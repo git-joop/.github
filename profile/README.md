@@ -20,7 +20,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/intro-dark.png">
-  <img src="images/intro-light.png" alt="깃줍 소개 글 예시. 저장소가 하는 일을 한 줄로 소개하고, 어떤 프로젝트인지와 왜 주목받는지를 설명해요." width="100%">
+  <img src="images/intro-light.png" alt="깃줍 소개 글 예시. 1위 git-joop/gitjoop-backend, GitHub에서 뜨는 저장소를 매일 아침 한국어로 풀어 줘요. 저장소가 하는 일과 왜 주목받는지를 설명해요." width="100%">
 </picture>
 </p>
 
